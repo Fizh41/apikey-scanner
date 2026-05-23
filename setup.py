@@ -1,0 +1,2 @@
+from setuptools import setup, find_packages
+setup(name="apikey-scanner", version="1.0.0", packages=find_packages(), description="Scan code for leaked API keys", author="Fizh41", license="MIT", python_requires=">=3.8", entry_points={"console_scripts": ["apikey-scanner=apikey_scanner.cli:main"]})
